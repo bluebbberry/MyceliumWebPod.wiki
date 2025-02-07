@@ -1,3 +1,5 @@
+![_bc55351d-39e7-4745-9fd6-0b8ed4b1c5a3](https://github.com/user-attachments/assets/d28613a6-931d-42b2-a360-f9063241dae8)
+
 Main criteria of a mycelium web server:
 1.	Federated learning: Trains AI model based on decentralized, federated learning (volunteer-based computing)
 2.	Social Web-Integration: Integrated in ActivityPub (for feedback; users can also contribute knowledge and make requests)
